@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport">
+  <title>Amigo Secreto</title>
+  <link rel="stylesheet" href="style.css">
+</head>/
+<body>
+  <main class="container">
+  <h1>🎄 Amigo Secreto da Família Nunes 🎄</h1>
+
+    <!-- TELA 1: Organizador cria o sorteio -->
+    <div id="tela-organizador">
+      <p>Adicione os participantes:</p>
+      
+      <div class="input-grupo">
+        <input type="text" id="nomeInput" placeholder="Nome (ex: João)">
+        <input type="text" id="grupoInput" placeholder="Sobrenome (Opcional)">
+        <button id="btnAdicionar">Adicionar</button>
+      </div>
+
+      <ul id="listaParticipantes"></ul>
+      <button id="btnGerarLinks" class="btn-verde" disabled>Gerar Links Individuais</button>
+
+      <!-- Lista de links prontos para copiar -->
+      <div id="areaLinks" class="escondido">
+        <h3>Envie cada link no privado:</h3>
+        <ul id="listaLinks"></ul>
+      </div>
+    </div>
+
+    <!-- TELA 2: Participante abre o link recebido -->
+    <div id="tela-revelacao" class="escondido">
+      <p>Olá, <strong id="nomeParticipante"></strong>!</p>
+      <button id="btnRevelar" class="btn-verde">Revelar meu Amigo Secreto</button>
+      <p id="textoSorteado" class="resultado-texto escondido"></p>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
