@@ -1,0 +1,167 @@
+/* Importa uma fonte mais moderna do Google Fonts */
+@import url('https://googleapis.com');
+
+* {
+  box-sizing: border-box; /* Garante que nada vaze para fora das caixas */
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 1rem;
+  color: #1e293b;
+
+  /* Camada branca suave (0.35 de opacidade) para suavizar os enfeites sem esconder */
+  background: 
+    linear-gradient(rgba(255, 255, 255, 0.35), rgba(255, 255, 255, 0.35)), 
+    url('fundo.jpg'); /* Troque 'fundo.jpg' pelo nome exato do arquivo dessa imagem */
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+.container {
+  background: rgba(255, 255, 255, 0.95); /* Branco quase sólido para leitura perfeita */
+  padding: 2.5rem 2rem;
+  border-radius: 20px;
+  /* Sombra mais forte para destacar o quadro branco sobre o fundo claro */
+  box-shadow: 0 15px 35px rgba(15, 23, 42, 0.18), 0 0 0 1px rgba(0, 0, 0, 0.05);
+  width: 100%;
+  max-width: 480px;
+  text-align: center;
+  border-top: 6px solid #e11d48; /* Combina exatamente com as bolinhas vermelhas do fundo! */
+}
+
+
+h1 {
+  font-size: 1.8rem;
+  color: #0f172a;
+  margin-bottom: 0.5rem;
+}
+
+p {
+  color: #64748b;
+  font-size: 0.95rem;
+  margin-bottom: 1.5rem;
+}
+
+/* Organiza os campos um embaixo do outro para não apertar na tela */
+.input-grupo {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin-bottom: 1.5rem;
+}
+
+input {
+  width: 100%;
+  padding: 0.85rem 1rem;
+  border: 2px solid #e2e8f0;
+  border-radius: 10px;
+  font-size: 0.95rem;
+  font-family: inherit;
+  transition: border-color 0.2s;
+}
+
+input:focus {
+  outline: none;
+  border-color: #e11d48;
+}
+
+button {
+  padding: 0.85rem 1.2rem;
+  border: none;
+  border-radius: 10px;
+  background: #e11d48; /* Vermelho vibrante */
+  color: #ffffff;
+  font-size: 1rem;
+  font-weight: 600;
+  font-family: inherit;
+  cursor: pointer;
+  transition: transform 0.1s, background 0.2s;
+}
+
+button:hover:not(:disabled) {
+  background: #be123c;
+  transform: translateY(-1px);
+}
+
+button:active:not(:disabled) {
+  transform: translateY(0);
+}
+
+button:disabled {
+  background: #cbd5e1;
+  color: #94a3b8;
+  cursor: not-allowed;
+}
+
+.btn-verde {
+  background: #10b981;
+  width: 100%;
+  margin-top: 0.5rem;
+}
+
+.btn-verde:hover:not(:disabled) {
+  background: #059669;
+}
+
+/* Lista de participantes e links */
+ul {
+  list-style: none;
+  text-align: left;
+  margin-bottom: 1rem;
+  max-height: 220px;
+  overflow-y: auto;
+}
+
+li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.75rem 1rem;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  margin-bottom: 0.5rem;
+  font-size: 0.95rem;
+}
+
+li button {
+  padding: 0.4rem 0.8rem;
+  font-size: 0.85rem;
+  background: #3b82f6;
+}
+
+li button:hover {
+  background: #2563eb;
+}
+
+#areaLinks h3 {
+  margin: 1.5rem 0 1rem;
+  font-size: 1.1rem;
+  color: #0f172a;
+}
+
+/* Tela de revelação */
+.resultado-texto {
+  font-size: 1.5rem;
+  margin-top: 1.5rem;
+  padding: 1.2rem;
+  background: #fef2f2;
+  border: 2px dashed #e11d48;
+  border-radius: 12px;
+  color: #be123c;
+  font-weight: 700;
+}
+
+.escondido {
+  display: none;
+}
